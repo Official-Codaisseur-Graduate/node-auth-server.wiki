@@ -92,7 +92,7 @@ Refresh tokens are credentials used to obtain access tokens.  Refresh tokens are
 token, it is included when issuing an access token.
 
 A refresh token is a string representing the authorization granted to the client by the resource owner.  The string is usually opaque to the client.  The token denotes an identifier used to retrieve the authorization information.  Unlike access tokens, refresh tokens are intended for use only with authorization servers and are never sent to resource servers.
-
+```
   +--------+                                           +---------------+
   |        |--(A)------- Authorization Grant --------->|               |
   |        |                                           |               |
@@ -113,8 +113,9 @@ A refresh token is a string representing the authorization granted to the client
   |        |                                           |               |
   |        |<-(H)----------- Access Token -------------|               |
   +--------+           & Optional Refresh Token        +---------------+
+```
 
-  The flow illustrated in Figure 2 includes the following steps:
+  The flow illustrates the following steps:
 
    (A)  The client requests an access token by authenticating with the
         authorization server and presenting an authorization grant.
