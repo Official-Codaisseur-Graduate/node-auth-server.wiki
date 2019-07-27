@@ -49,6 +49,8 @@ The payload is then Base64Url encoded to form the second part of the JSON Web To
 
 Do note that for signed tokens this information, though protected against tampering, is readable by anyone. Do not put secret information in the payload or header elements of a JWT unless it is encrypted.
 
+> For more information about claims [visit this link](https://tools.ietf.org/html/rfc7519#section-4)
+
 #### Signature
 To create the signature part you have to take the encoded header, the encoded payload, a secret, the algorithm specified in the header, and sign that.
 
