@@ -4,7 +4,9 @@ Below you will find a list of sections explaining how to edit and customize some
 
 1. [Introduction](./introduction.md)
 2. [Authorization Grant](./authorization-grants.md)
+3. [Response Types](./response-types.md)
 3. [Tokens](./tokens/index.md)
+    - [What are JWT Tokens](./tokens/what-are-jwt-tokens.md)
     - [Token Introspection](./tokens/token-introspection.md)
     - [JWT responses for Token Introspection](./tokens/jwt-resp-token-introspec.md)
     - [Access Token](./tokens/access-token.md)
@@ -17,7 +19,7 @@ Below you will find a list of sections explaining how to edit and customize some
 5. [Default Parameters](./default-params.md)
 6. [Modifying the Server](./modify-server/index.md)
     - [Routes](./modify-server/routes.md)
-    - [Scopes](./modify-server/scopes.md)
+    - [Scopes](./modify-server/scopes-claims.md)
 7. [Tutorials](./tutorials/index.md)
     - [Adding a client](./tutorials/adding-client.md)
     - [Protecting Node API](./tutorials/protecting-node-api.md)
