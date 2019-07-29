@@ -2,9 +2,9 @@
 
 Below you will find a list of sections explaining how to edit and customize some important aspects of the Auth Server.
 
-1. [Introduction](./introduction.md)
-2. [Authorization Grant](./authorization-grants.md)
-3. [Response Types](./response-types.md)
+1. [Introduction](./introduction)
+2. [Authorization Grant](./authorization-grants)
+3. [Response Types](./response-types)
 3. [Tokens](./tokens/index.md)
     - [What are JWT Tokens](./tokens/what-are-jwt-tokens.md)
     - [Token Introspection](./tokens/token-introspection.md)
