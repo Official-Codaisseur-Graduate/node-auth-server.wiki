@@ -4,7 +4,7 @@ Below you will find a list of sections explaining how to edit and customize some
 
 1. [Introduction](./introduction)
 2. [Authorization Grant](./authorization-grants)
-3. [Response Types](./response-types)
+3. [Response Types](./response-types-and-flows)
 3. [Tokens](./tokens/index)
     - [What are JWT Tokens](./tokens/what-are-jwt-tokens)
     - [Token Introspection](./tokens/token-introspection)
